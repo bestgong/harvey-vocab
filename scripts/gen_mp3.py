@@ -516,6 +516,28 @@ PHRASES = [
     "It was",
     "will you",
     "get help",
+    # The Enormous Turnip (2026-11-02)
+    "one morning",
+    "pick this one",
+    "tug at",
+    "puffing and panting",
+    "tug and tug",
+    "red in the face",
+    "race into the field",
+    "try again",
+    "as hard as they could",
+    "let go of",
+    "fall over",
+    "brush off",
+    "try once more",
+    "just then",
+    "some more",
+    "begin to move",
+    "pop out of the ground",
+    "time for bed",
+    "chop up",
+    "for lunch",
+    "every day for a month",
 ]
 
 def slugify(text):

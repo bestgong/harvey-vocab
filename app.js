@@ -487,6 +487,7 @@
     swim: ["swam", "swum"],
     take: ["took", "taken"],
     teach: ["taught"],
+    tear: ["tore", "torn"],
     tell: ["told"],
     think: ["thought"],
     throw: ["threw", "thrown"],
