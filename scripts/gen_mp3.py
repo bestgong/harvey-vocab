@@ -592,6 +592,21 @@ PHRASES = [
     "run off",
     "look back",
     "cheers for",
+    # The Goose that Laid the Golden Egg (2026-11-17)
+    "this map shows",
+    "every morning",
+    "in the village",
+    "something strange",
+    "dark yellow",
+    "at first",
+    "How much",
+    "so much money",
+    "it's too good for me",
+    "save the money",
+    "spend all of it",
+    "the next morning",
+    "full of gold",
+    "cut open",
 ]
 
 def slugify(text):
